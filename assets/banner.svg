@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2980" />
+      <stop offset="100%" stop-color="#26D0CE" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)" rx="15" />
+  
+  <text x="50%" y="45%" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="white" text-anchor="middle" filter="url(#glow)">
+    Awesome Supply Chain Visibility
+  </text>
+  <text x="50%" y="70%" font-family="Arial, sans-serif" font-size="18" fill="#e0e0e0" text-anchor="middle">
+    Curated List of SaaS Products &amp; Open-Source Projects
+  </text>
+  
+  <!-- Dynamic moving dot to simulate shipment tracking -->
+  <circle cx="0" cy="85%" r="6" fill="#fff" filter="url(#glow)">
+    <animate attributeName="cx" values="10%; 90%; 10%" dur="4s" repeatCount="indefinite" />
+  </circle>
+  <path d="M 80 170 L 720 170" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="5,5" />
+</svg>
