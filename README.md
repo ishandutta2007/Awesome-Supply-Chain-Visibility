@@ -1,2 +1,109 @@
 # Awesome-Supply-Chain-Visibility
 
+# Top Supply Chain Visibility Tools Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on Real-Time Shipment Tracking, Multimodal Visibility, Predictive ETAs, Risk & Control Tower Capabilities*  
+**Last updated: August 2026**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Supply Chain Visibility**. These tools provide real-time or near-real-time location and status of shipments across road, ocean, air, rail, and parcel modes, enabling exception management, predictive ETAs, and end-to-end supply chain transparency.
+
+**Examples** include Project44, FourKites, Shippeo, Overhaul, Everstream Analytics, GoComet, Descartes MacroPoint, ClearMetal, Infor Nexus, One Network Enterprises, Roambee, FarEye, and Interos (the category leaders).
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted track-and-trace, EPCIS-based visibility, transportation management, blockchain-style provenance, and related logistics tools — ideal for organizations seeking data ownership, standards compliance, or custom visibility layers. (Note: pure real-time multi-carrier GPS/ELD networks remain dominated by commercial platforms.)
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saas-products)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[Project44](https://www.project44.com/)**  
+  Leading multimodal supply chain visibility platform offering real-time tracking, predictive ETAs, and control-tower style insights across truckload, LTL, ocean, air, and rail.
+
+- **[FourKites](https://www.fourkites.com/)**  
+  Real-time visibility and supply chain execution platform with strong over-the-road, yard, and dock visibility capabilities plus predictive analytics.
+
+- **[Shippeo](https://www.shippeo.com/)**  
+  European-rooted real-time transportation visibility platform providing predictive delivery information across multiple transport modes and geographies.
+
+- **[Overhaul](https://overhaul.com/)**  
+  Visibility and risk-management platform focused on high-value, high-risk shipments with monitoring, insurance, and exception response features.
+
+- **[Everstream Analytics](https://www.everstream.ai/)**  
+  Supply chain risk and visibility platform combining disruption intelligence, predictive risk scoring, and multi-tier network mapping.
+
+- **[GoComet](https://www.gocomet.com/)**  
+  Freight visibility and management platform popular for international shipments, rate management, and tracking across modes.
+
+- **[Descartes MacroPoint](https://www.descartes.com/)**  
+  Established visibility solution providing location tracking and status updates, integrated within the broader Descartes logistics network.
+
+- **[Infor Nexus](https://www.infor.com/)**  
+  Multi-enterprise supply chain network offering visibility, collaboration, and execution capabilities across global trade partners.
+
+- **[One Network Enterprises](https://www.onenetwork.com/)**  
+  Real-time business network platform delivering multi-party visibility, planning, and execution for complex supply chains.
+
+- **[Roambee](https://www.roambee.com/)**, **[FarEye](https://www.fareye.com/)**, **[Interos](https://www.interos.ai/)**  
+  Additional strong platforms covering sensor-based tracking, last-mile/visibility orchestration, and multi-tier supply chain risk/intelligence.
+
+## Open-Source GitHub Projects
+
+- **[OpenEPCIS](https://github.com/openepcis)**  
+  Open-source toolkit implementing GS1 EPCIS 2.0 and CBV standards for capturing and sharing supply-chain visibility events (what, when, where, why). Ideal foundation for standards-based traceability and Digital Product Passports.
+
+- **[Eclipse Tractus-X Traceability (Trace-X)](https://github.com/eclipse-tractusx/traceability-foss)**  
+  Open-source parts traceability solution developed within the Catena-X ecosystem, enabling companies to track serialized parts and batches across supplier networks.
+
+- **[Kaporeal TMS](https://kaporeal.com/)**  
+  Open-source transportation management system supporting load management, dispatch, shipment tracking, documents, and logistics operations — fully self-hostable.
+
+- **[Fleetbase](https://fleetbase.io/)**  
+  Modular open-source logistics OS covering fleet management, order tracking, driver apps, warehousing, and related operational modules under AGPL.
+
+- **[ChainTrack](https://github.com/aravikishan/ChainTrack)**  
+  Supply chain integrity platform using SHA-256 hash chains, QR codes, and tamper detection to create verifiable product journey records.
+
+- **[OpenBoxes](https://openboxes.com/)**  
+  Open-source inventory and supply chain management system with stock movement, shipment tracking, and lot/expiry control — originally designed for healthcare but adaptable.
+
+- **[ShipTrack and carrier trackers](https://github.com/Aswincloud/shiptrack)**  
+  Lightweight open-source, self-hostable shipment tracking tools that aggregate status from specific carriers via APIs or public pages.
+
+- **[Blockchain / provenance projects (BlockTrace and similar)](https://github.com/milonip/BlockTrace)**  
+  Decentralized or hash-based supply chain tracking systems that record immutable product events for authenticity and end-to-end visibility.
+
+### Additional Strong Open-Source Options
+
+- **Fosstrak** and other EPC/RFID middleware implementations for event capture.
+- **Dependency-Track** and software-supply-chain tools (SBOM-focused visibility).
+- **Odoo / ERPNext logistics and inventory modules** extended with tracking maps and carrier integrations.
+- **ETA and geofencing toolkits** built on telematics APIs (Geotab, Samsara, etc.).
+- Many academic and regional track-and-trace prototypes using IoT, blockchain, or EPCIS.
+
+**Frameworks for building custom systems**: Start with **OpenEPCIS** or **Tractus-X Traceability** for standards-compliant event capture and sharing. Layer a TMS or logistics OS (**Kaporeal**, **Fleetbase**) for operational workflows, add hash-chain or blockchain components for tamper-evident provenance, and integrate carrier/telematics feeds or public tracking APIs for real-time status. OpenBoxes or ERP modules can handle inventory-side visibility.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Real-time multi-modal visibility at enterprise scale depends heavily on carrier network coverage, ELD/GPS integrations, and data-sharing agreements that commercial platforms have spent years building. Open-source tools excel at standards, internal tracking, and custom layers but rarely match the breadth of live carrier networks out of the box.
+- Always validate data accuracy, security, and regulatory requirements (e.g., for food, pharma, or high-value goods) before production use.
+
+---
+
+**Made for supply chain leaders, logistics managers, 3PLs, and developers building visibility solutions.**  
+Let's make supply chain visibility more standards-based, interoperable, and open.
