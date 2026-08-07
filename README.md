@@ -22,20 +22,20 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-| Name | Description | Pricing | Free Tier Limit |
-|---|---|---|---|
-| **[Project44](https://www.project44.com/)** | Leading multimodal supply chain visibility platform offering real-time tracking, predictive ETAs, and control-tower style insights across truckload, LTL, ocean, air, and rail. | Custom / Enterprise | N/A |
-| **[FourKites](https://www.fourkites.com/)** | Real-time visibility and supply chain execution platform with strong over-the-road, yard, and dock visibility capabilities plus predictive analytics. | Custom / Enterprise | N/A |
-| **[Shippeo](https://www.shippeo.com/)** | European-rooted real-time transportation visibility platform providing predictive delivery information across multiple transport modes and geographies. | Custom / Enterprise | N/A |
-| **[Overhaul](https://overhaul.com/)** | Visibility and risk-management platform focused on high-value, high-risk shipments with monitoring, insurance, and exception response features. | Custom / Enterprise | N/A |
-| **[Everstream Analytics](https://www.everstream.ai/)** | Supply chain risk and visibility platform combining disruption intelligence, predictive risk scoring, and multi-tier network mapping. | Custom / Enterprise | N/A |
-| **[GoComet](https://www.gocomet.com/)** | Freight visibility and management platform popular for international shipments, rate management, and tracking across modes. | Custom / Enterprise | N/A |
-| **[Descartes MacroPoint](https://www.descartes.com/)** | Established visibility solution providing location tracking and status updates, integrated within the broader Descartes logistics network. | Custom / Enterprise | N/A |
-| **[Infor Nexus](https://www.infor.com/)** | Multi-enterprise supply chain network offering visibility, collaboration, and execution capabilities across global trade partners. | Custom / Enterprise | N/A |
-| **[One Network Enterprises](https://www.onenetwork.com/)** | Real-time business network platform delivering multi-party visibility, planning, and execution for complex supply chains. | Custom / Enterprise | N/A |
-| **[Roambee](https://www.roambee.com/)** | Strong platform covering sensor-based tracking. | Custom / Enterprise | N/A |
-| **[FarEye](https://www.fareye.com/)** | Strong platform for last-mile/visibility orchestration. | Custom / Enterprise | N/A |
-| **[Interos](https://www.interos.ai/)** | Strong platform for multi-tier supply chain risk/intelligence. | Custom / Enterprise | N/A |
+| Name | Description | Company Size | Pricing | Free Tier Limit |
+|---|---|---|---|---|
+| **[Infor Nexus](https://www.infor.com/)** | Multi-enterprise supply chain network offering visibility, collaboration, and execution capabilities across global trade partners. | ~$13B Valuation (Infor) | Custom / Enterprise | N/A |
+| **[Descartes MacroPoint](https://www.descartes.com/)** | Established visibility solution providing location tracking and status updates, integrated within the broader Descartes logistics network. | ~$8B Market Cap (Descartes) | Custom / Enterprise | N/A |
+| **[Project44](https://www.project44.com/)** | Leading multimodal supply chain visibility platform offering real-time tracking, predictive ETAs, and control-tower style insights across truckload, LTL, ocean, air, and rail. | ~$2.7B Valuation | Custom / Enterprise | N/A |
+| **[FourKites](https://www.fourkites.com/)** | Real-time visibility and supply chain execution platform with strong over-the-road, yard, and dock visibility capabilities plus predictive analytics. | ~$1.2B Valuation | Custom / Enterprise | N/A |
+| **[Interos](https://www.interos.ai/)** | Strong platform for multi-tier supply chain risk/intelligence. | ~$1B Valuation | Custom / Enterprise | N/A |
+| **[One Network Enterprises](https://www.onenetwork.com/)** | Real-time business network platform delivering multi-party visibility, planning, and execution for complex supply chains. | ~$839M Valuation (Acquired) | Custom / Enterprise | N/A |
+| **[Overhaul](https://overhaul.com/)** | Visibility and risk-management platform focused on high-value, high-risk shipments with monitoring, insurance, and exception response features. | ~$500M Valuation | Custom / Enterprise | N/A |
+| **[Shippeo](https://www.shippeo.com/)** | European-rooted real-time transportation visibility platform providing predictive delivery information across multiple transport modes and geographies. | ~$200M Valuation | Custom / Enterprise | N/A |
+| **[Roambee](https://www.roambee.com/)** | Strong platform covering sensor-based tracking. | ~$150M Valuation | Custom / Enterprise | N/A |
+| **[Everstream Analytics](https://www.everstream.ai/)** | Supply chain risk and visibility platform combining disruption intelligence, predictive risk scoring, and multi-tier network mapping. | ~$150M Valuation | Custom / Enterprise | N/A |
+| **[FarEye](https://www.fareye.com/)** | Strong platform for last-mile/visibility orchestration. | ~$100M Valuation | Custom / Enterprise | N/A |
+| **[GoComet](https://www.gocomet.com/)** | Freight visibility and management platform popular for international shipments, rate management, and tracking across modes. | ~$50M Valuation | Custom / Enterprise | N/A |
 
 ## Open-Source GitHub Projects
 
