@@ -31,15 +31,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Everstream Analytics](https://www.everstream.ai/)** | Supply chain risk and visibility platform combining disruption intelligence, predictive risk scoring, and multi-tier network mapping. | Custom / Enterprise | N/A |
 | **[GoComet](https://www.gocomet.com/)** | Freight visibility and management platform popular for international shipments, rate management, and tracking across modes. | Custom / Enterprise | N/A |
 | **[Descartes MacroPoint](https://www.descartes.com/)** | Established visibility solution providing location tracking and status updates, integrated within the broader Descartes logistics network. | Custom / Enterprise | N/A |
-
-- **[Infor Nexus](https://www.infor.com/)**  
-  Multi-enterprise supply chain network offering visibility, collaboration, and execution capabilities across global trade partners.
-
-- **[One Network Enterprises](https://www.onenetwork.com/)**  
-  Real-time business network platform delivering multi-party visibility, planning, and execution for complex supply chains.
-
-- **[Roambee](https://www.roambee.com/)**, **[FarEye](https://www.fareye.com/)**, **[Interos](https://www.interos.ai/)**  
-  Additional strong platforms covering sensor-based tracking, last-mile/visibility orchestration, and multi-tier supply chain risk/intelligence.
+| **[Infor Nexus](https://www.infor.com/)** | Multi-enterprise supply chain network offering visibility, collaboration, and execution capabilities across global trade partners. | Custom / Enterprise | N/A |
+| **[One Network Enterprises](https://www.onenetwork.com/)** | Real-time business network platform delivering multi-party visibility, planning, and execution for complex supply chains. | Custom / Enterprise | N/A |
+| **[Roambee](https://www.roambee.com/)** | Strong platform covering sensor-based tracking. | Custom / Enterprise | N/A |
+| **[FarEye](https://www.fareye.com/)** | Strong platform for last-mile/visibility orchestration. | Custom / Enterprise | N/A |
+| **[Interos](https://www.interos.ai/)** | Strong platform for multi-tier supply chain risk/intelligence. | Custom / Enterprise | N/A |
 
 ## Open-Source GitHub Projects
 
