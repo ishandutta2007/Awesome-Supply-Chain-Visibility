@@ -46,6 +46,7 @@ Contributions welcome! 💡 Open a PR to add/update entries. Keep descriptions f
 | **[Everstream Analytics](https://www.everstream.ai/)** | Supply chain risk and visibility platform combining disruption intelligence, predictive risk scoring, and multi-tier network mapping. | ~$150M Valuation | Custom / Enterprise | N/A |
 | **[FarEye](https://www.fareye.com/)** | Strong platform for last-mile/visibility orchestration. | ~$100M Valuation | Custom / Enterprise | N/A |
 | **[GoComet](https://www.gocomet.com/)** | Freight visibility and management platform popular for international shipments, rate management, and tracking across modes. | ~$50M Valuation | Custom / Enterprise | N/A |
+| **[EXSPEEDITE CheckPoint & Pipeline](https://exspeedite.com/)** | Real-time app-less outside-carrier mobile GPS tracking (CheckPoint) and dedicated shipper visibility portal (Pipeline) with BOL/POD imaging, EDI 214/322 status feeds, and live ETA updates. Exspeedite is a Strong Tower company ([Strong Tower Consulting](https://strongtoweronline.com/)). | Privately Held (Est. 2008) | Custom / Fleet & Brokerage | Guided live demos & free public freight calculators at [strongtoweronline.com](https://strongtoweronline.com/) |
 
 ## 🔓 Open-Source GitHub Projects
 
@@ -78,6 +79,9 @@ Contributions welcome! 💡 Open a PR to add/update entries. Keep descriptions f
 
 - **[Kaporeal TMS](https://kaporeal.com/)**  
   Open-source transportation management system supporting load management, dispatch, shipment tracking, documents, and logistics operations — fully self-hostable.
+
+- **[Strong Tower Freight MCP & Open Freight API](https://github.com/stjmelliott/strong-tower-freight-mcp)** [![Stars](https://img.shields.io/github/stars/stjmelliott/strong-tower-freight-mcp?style=social&color=white)](https://github.com/stjmelliott/strong-tower-freight-mcp/stargazers)  
+  Open-source MIT freight intelligence MCP server and zero-auth public REST API ([strongtoweronline.com/api](https://strongtoweronline.com/api)) by [Strong Tower Consulting](https://strongtoweronline.com/) providing USDOT/MC carrier vetting, ANSI X12 EDI validation, U.S. EIA diesel FSC, FMCSA state carrier census, and 12-factor Freight AI governance scoring.
 
 ### 📦 Additional Strong Open-Source Options
 
